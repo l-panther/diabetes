@@ -1,0 +1,138 @@
+/* ========================================
+   Reusable Offcanvas
+======================================== */
+
+dialog.offcanvas {
+  --offcanvas-width: 280px;
+  --offcanvas-background: #fff;
+  --offcanvas-color: #222;
+  --offcanvas-direction: 100%;
+
+  position: fixed;
+  inset: 0 0 0 auto;
+
+  margin: 0;
+  padding: 0;
+
+  width: min(var(--offcanvas-width), 100%);
+  max-width: 100%;
+
+  height: 100dvh;
+  max-height: none;
+
+  box-sizing: border-box;
+  border: 0;
+
+  background: var(--offcanvas-background);
+  color: var(--offcanvas-color);
+
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.offcanvas[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Opening */
+
+dialog.offcanvas.is-open {
+  animation: offcanvas-in
+    var(--dialog-duration)
+    var(--dialog-easing)
+    var(--dialog-delay) both;
+}
+
+/* Closing */
+
+dialog.offcanvas.is-closing {
+  animation: offcanvas-out
+    var(--dialog-duration)
+    var(--dialog-easing) both;
+}
+
+/* Right-hand panel */
+
+dialog.offcanvas-end {
+  inset: 0 0 0 auto;
+  --offcanvas-direction: 100%;
+}
+
+/* Left-hand panel */
+
+dialog.offcanvas-start {
+  inset: 0 auto 0 0;
+  --offcanvas-direction: -100%;
+}
+
+/* Keyframes */
+
+@keyframes offcanvas-in {
+  from {
+    transform: translateX(var(--offcanvas-direction));
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes offcanvas-out {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(var(--offcanvas-direction));
+  }
+}
+
+/* Header */
+
+.offcanvas-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+/* Body */
+
+.offcanvas-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+/* Close button */
+
+.offcanvas-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  border: 0;
+  border-radius: 6px;
+
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.offcanvas-close:hover {
+  background: rgba(128, 128, 128, .15);
+}
+
+.offcanvas-close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

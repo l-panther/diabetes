@@ -1,0 +1,171 @@
+
+/* ========================================
+   Navbar
+======================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.site-nav {
+  padding: 1rem 0;
+  background: rgba(238, 243, 241, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand */
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--teal);
+}
+
+/* Desktop links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav .nav-link {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: .92rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: .5rem .9rem;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+  color: var(--teal);
+}
+
+/* Mobile toggle */
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.nav-toggle:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+/* ========================================
+   Sidenav Theme
+======================================== */
+
+dialog.offcanvas.sidenav {
+  --offcanvas-width: 280px;
+  --offcanvas-background: var(--teal-dark);
+  --offcanvas-color: #fff;
+}
+
+.sidenav .offcanvas-header {
+  border-bottom: 1px solid rgba(255, 255, 255, .15);
+  padding: 1.4rem 1.5rem;
+}
+
+.sidenav .brand {
+  color: #fff;
+}
+
+.sidenav .brand span {
+  color: #A9E0C6;
+}
+
+.sidenav .offcanvas-body {
+  padding: 1.5rem;
+}
+
+/* Sidenav links */
+
+.sidenav-links {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidenav-links li {
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+
+.sidenav-links li:first-child {
+  border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+.sidenav-links a {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1rem;
+  color: #E4F0EC;
+  text-decoration: none;
+  padding: .95rem .2rem;
+}
+
+.sidenav-links a:hover {
+  color: #A9E0C6;
+}
+
+/* BMI button */
+
+.sidenav .btn-risk {
+  color: var(--teal-dark);
+}
+
+.sidenav-action {
+  margin-top: 1.5rem;
+  width: 100%;
+  justify-content: center;
+}
+
+/* ========================================
+   Responsive Navigation
+======================================== */
+
+@media (max-width: 991.98px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+}

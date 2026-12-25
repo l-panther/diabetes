@@ -1,0 +1,151 @@
+
+/* ========================================
+   Responsive 12-Column Grid
+======================================== */
+
+.row {
+  --grid-gap-x: 1.5rem;
+  --grid-gap-y: 1.5rem;
+
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap-x);
+  row-gap: var(--grid-gap-y);
+}
+
+.row > * {
+  min-width: 0;
+  grid-column: span 12;
+}
+
+/* ========================================
+   Base Columns
+======================================== */
+
+.row > .col-1 { grid-column: span 1; }
+.row > .col-2 { grid-column: span 2; }
+.row > .col-3 { grid-column: span 3; }
+.row > .col-4 { grid-column: span 4; }
+.row > .col-5 { grid-column: span 5; }
+.row > .col-6 { grid-column: span 6; }
+.row > .col-7 { grid-column: span 7; }
+.row > .col-8 { grid-column: span 8; }
+.row > .col-9 { grid-column: span 9; }
+.row > .col-10 { grid-column: span 10; }
+.row > .col-11 { grid-column: span 11; }
+.row > .col-12 { grid-column: span 12; }
+
+/* ========================================
+   Small — 576px
+======================================== */
+
+@media (min-width: 576px) {
+  .row > .col-sm-1 { grid-column: span 1; }
+  .row > .col-sm-2 { grid-column: span 2; }
+  .row > .col-sm-3 { grid-column: span 3; }
+  .row > .col-sm-4 { grid-column: span 4; }
+  .row > .col-sm-5 { grid-column: span 5; }
+  .row > .col-sm-6 { grid-column: span 6; }
+  .row > .col-sm-7 { grid-column: span 7; }
+  .row > .col-sm-8 { grid-column: span 8; }
+  .row > .col-sm-9 { grid-column: span 9; }
+  .row > .col-sm-10 { grid-column: span 10; }
+  .row > .col-sm-11 { grid-column: span 11; }
+  .row > .col-sm-12 { grid-column: span 12; }
+}
+
+/* ========================================
+   Medium — 768px
+======================================== */
+
+@media (min-width: 768px) {
+  .row > .col-md-1 { grid-column: span 1; }
+  .row > .col-md-2 { grid-column: span 2; }
+  .row > .col-md-3 { grid-column: span 3; }
+  .row > .col-md-4 { grid-column: span 4; }
+  .row > .col-md-5 { grid-column: span 5; }
+  .row > .col-md-6 { grid-column: span 6; }
+  .row > .col-md-7 { grid-column: span 7; }
+  .row > .col-md-8 { grid-column: span 8; }
+  .row > .col-md-9 { grid-column: span 9; }
+  .row > .col-md-10 { grid-column: span 10; }
+  .row > .col-md-11 { grid-column: span 11; }
+  .row > .col-md-12 { grid-column: span 12; }
+}
+
+/* ========================================
+   Large — 992px
+======================================== */
+
+@media (min-width: 992px) {
+  .row > .col-lg-1 { grid-column: span 1; }
+  .row > .col-lg-2 { grid-column: span 2; }
+  .row > .col-lg-3 { grid-column: span 3; }
+  .row > .col-lg-4 { grid-column: span 4; }
+  .row > .col-lg-5 { grid-column: span 5; }
+  .row > .col-lg-6 { grid-column: span 6; }
+  .row > .col-lg-7 { grid-column: span 7; }
+  .row > .col-lg-8 { grid-column: span 8; }
+  .row > .col-lg-9 { grid-column: span 9; }
+  .row > .col-lg-10 { grid-column: span 10; }
+  .row > .col-lg-11 { grid-column: span 11; }
+  .row > .col-lg-12 { grid-column: span 12; }
+}
+
+/* ========================================
+   Extra Large — 1200px
+======================================== */
+
+@media (min-width: 1200px) {
+  .row > .col-xl-1 { grid-column: span 1; }
+  .row > .col-xl-2 { grid-column: span 2; }
+  .row > .col-xl-3 { grid-column: span 3; }
+  .row > .col-xl-4 { grid-column: span 4; }
+  .row > .col-xl-5 { grid-column: span 5; }
+  .row > .col-xl-6 { grid-column: span 6; }
+  .row > .col-xl-7 { grid-column: span 7; }
+  .row > .col-xl-8 { grid-column: span 8; }
+  .row > .col-xl-9 { grid-column: span 9; }
+  .row > .col-xl-10 { grid-column: span 10; }
+  .row > .col-xl-11 { grid-column: span 11; }
+  .row > .col-xl-12 { grid-column: span 12; }
+}
+
+/* ========================================
+   Grid Gutters
+======================================== */
+
+.g-0 { --grid-gap-x: 0; --grid-gap-y: 0; }
+.g-1 { --grid-gap-x: .25rem; --grid-gap-y: .25rem; }
+.g-2 { --grid-gap-x: .5rem; --grid-gap-y: .5rem; }
+.g-3 { --grid-gap-x: 1rem; --grid-gap-y: 1rem; }
+.g-4 { --grid-gap-x: 1.5rem; --grid-gap-y: 1.5rem; }
+.g-5 { --grid-gap-x: 3rem; --grid-gap-y: 3rem; }
+
+.gx-0 { --grid-gap-x: 0; }
+.gx-1 { --grid-gap-x: .25rem; }
+.gx-2 { --grid-gap-x: .5rem; }
+.gx-3 { --grid-gap-x: 1rem; }
+.gx-4 { --grid-gap-x: 1.5rem; }
+.gx-5 { --grid-gap-x: 3rem; }
+
+.gy-0 { --grid-gap-y: 0; }
+.gy-1 { --grid-gap-y: .25rem; }
+.gy-2 { --grid-gap-y: .5rem; }
+.gy-3 { --grid-gap-y: 1rem; }
+.gy-4 { --grid-gap-y: 1.5rem; }
+.gy-5 { --grid-gap-y: 3rem; }
+
+/* ========================================
+   Automatic Responsive Grid
+======================================== */
+
+.auto-grid {
+  --grid-min-width: 250px;
+  --grid-gap: 1.5rem;
+
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, var(--grid-min-width)), 1fr));
+  gap: var(--grid-gap);
+}

@@ -1,0 +1,36 @@
+.about-content h2 {
+  font-size: 1.75rem;
+  margin-bottom: .5rem;
+}
+
+.about-content > p:not(.eyebrow) {
+  color: var(--ink-soft);
+}
+
+.about-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stat-chip{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:1rem 1.2rem;
+  font-family:var(--font-mono);
+}
+.stat-chip .num{ font-size:1.6rem; font-weight:600; color:var(--teal); display:block; }
+.stat-chip .label{ font-size:.72rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.06em; }
+
+.about-panel{
+  display:grid;
+  grid-template-columns:1.4fr .8fr;
+  gap:2.5rem;
+  align-items:center;
+  margin-top:-56px;
+  position:relative;
+  z-index:2;
+}
+
+@media (max-width:860px){ .about-panel{ grid-template-columns:1fr; margin-top:24px; } }

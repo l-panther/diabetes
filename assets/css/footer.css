@@ -1,0 +1,17 @@
+footer{
+  background:var(--ink);
+  color:#C9D6D3;
+  padding:48px 0 28px;
+  text-align:center;
+}
+footer h3{ color:#fff; font-size:1rem; margin-bottom:1rem; }
+footer .social a{
+  display:inline-flex; width:38px; height:38px;
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:50%;
+  align-items:center; justify-content:center;
+  margin:0 6px;
+  color:#fff;
+}
+footer .social a:hover{ background:var(--teal); border-color:var(--teal); }
+footer p{ font-size:.8rem; color:#8FA29E; margin-top:1.5rem; }

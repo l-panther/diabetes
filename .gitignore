@@ -1,0 +1,13 @@
+node_modules
+.nuxt
+.output
+dist
+.env
+.env.*node_modules/
+.env
+.DS_Store
+
+node_modules/
+.env
+.git-backup
+.DS_Store

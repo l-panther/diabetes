@@ -1,0 +1,67 @@
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(180deg, #0F5C66 0%, #123E46 100%);
+  color:#F4F8F7;
+  overflow:hidden;
+  position:relative;
+}
+.hero .wrap{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:48px;
+  align-items:center;
+  padding-top:64px;
+  padding-bottom:64px;
+  position:relative;
+}
+.hero .eyebrow { color:#A9E0C6; }
+@media (max-width:900px){
+  .hero .wrap{ grid-template-columns:1fr; }
+  .pulse-wrap{ display:none; }
+}
+.hero h1{
+  color:#fff;
+  font-size:clamp(2.2rem, 4.6vw, 3.4rem);
+  line-height:1.08;
+  margin-bottom:1rem;
+}
+.hero h1 em{ color:#A9E0C6; font-style:normal; }
+.hero p.lede{
+  font-family:var(--font-body);
+  font-size:1.15rem;
+  color:#D6E7E2;
+  max-width:46ch;
+  margin-bottom:2rem;
+}
+.btn-risk{
+  background:#E9F7EF;
+  color:var(--teal-dark);
+  font-family:var(--font-display);
+  font-weight:700;
+  letter-spacing:.02em;
+  padding:.9rem 1.7rem;
+  border-radius:999px;
+  border:none;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  transition:transform .15s ease, background .15s ease;
+}
+.btn-risk:hover{ background:#fff; transform:translateY(-2px); }
+
+/* Pulse line SVG */
+.pulse-wrap{ position:relative; }
+.pulse-line{ width:100%; height:auto; }
+.pulse-path{
+  stroke-dasharray:1000;
+  stroke-dashoffset:1000;
+  animation:draw 3.2s ease-in-out infinite;
+}
+@keyframes draw{
+  0%{ stroke-dashoffset:1000; }
+  55%{ stroke-dashoffset:0; }
+  100%{ stroke-dashoffset:-1000; }
+}
+@media (prefers-reduced-motion: reduce){
+  .pulse-path{ animation:none; stroke-dashoffset:0; }
+}

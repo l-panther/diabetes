@@ -1,0 +1,197 @@
+
+/* ========================================
+   BMI Modal Theme
+======================================== */
+
+dialog.modal.bmi-modal {
+  --modal-width: 500px;
+  --modal-radius: 20px;
+  --modal-background: #fff;
+  --modal-color: var(--ink);
+}
+
+/* Header */
+
+.bmi-modal .modal-header {
+  background: var(--teal);
+  color: #fff;
+  padding: 1.6rem 2rem 1.2rem;
+}
+
+.bmi-modal .modal-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.bmi-modal .modal-description {
+  font-size: .85rem;
+  color: #D6E7E2;
+}
+
+.bmi-modal .modal-close {
+  color: #fff;
+}
+
+/* Body */
+
+.bmi-modal .modal-body {
+  padding: 2rem;
+}
+
+/* Form fields */
+
+.bmi-field {
+  margin-bottom: 1rem;
+}
+
+.bmi-field:last-of-type {
+  margin-bottom: 1.5rem;
+}
+
+.bmi-modal .form-label {
+  display: block;
+  margin-bottom: .5rem;
+
+  font-family: var(--font-display);
+  font-size: .82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--ink-soft);
+}
+
+.bmi-modal .form-control {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: .7rem .9rem;
+
+  background: #fff;
+  color: var(--ink);
+
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  line-height: 1.5;
+
+  transition:
+    border-color .15s ease,
+    box-shadow .15s ease;
+}
+
+.bmi-modal .form-control:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(15, 92, 102, .15);
+}
+
+.bmi-modal .form-control.input-error {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(193, 68, 60, .12);
+}
+
+/* Validation */
+
+.field-error {
+  font-size: .8rem;
+  color: var(--red);
+  margin-top: .3rem;
+  min-height: 1.1em;
+}
+
+/* Calculate button */
+
+.calculate-bmi {
+  display: block;
+  width: 100%;
+
+  background: var(--ink);
+  color: #fff;
+
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 10px;
+  padding: .85rem;
+
+  cursor: pointer;
+  transition: background .15s ease;
+}
+
+.calculate-bmi:hover {
+  background: var(--teal);
+}
+
+/* Results */
+
+#result {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+/* Gauge */
+
+.gauge-wrap {
+  max-width: clamp(170px, 45vw, 260px);
+  margin: 0 auto;
+}
+
+#needle {
+  transform-origin: 100px 100px;
+  transform: rotate(-90deg);
+  transition: transform .6s cubic-bezier(.34, 1.4, .64, 1);
+}
+
+/* BMI output */
+
+#bmiOutput {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  color: var(--ink);
+}
+
+.status-text {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: .25rem;
+}
+
+#healthAdvice {
+  font-size: .9rem;
+  color: var(--ink-soft);
+  margin-top: .6rem;
+}
+
+.bmi-disclaimer {
+  font-size: .75rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-align: center;
+  margin: 1.25rem 0 0;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+  .bmi-modal .modal-body {
+    padding: 1.5rem;
+  }
+
+  .bmi-modal .modal-header {
+    padding: 1.3rem 1.5rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #needle {
+    transition: none;
+  }
+}

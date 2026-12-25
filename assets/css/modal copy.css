@@ -1,0 +1,77 @@
+
+/* ---------- BMI Modal ---------- */
+.bmi-modal .modal-content{
+  border-radius:20px;
+  border:none;
+  overflow:hidden;
+}
+.bmi-modal .modal-header{
+  background:var(--teal);
+  color:#fff;
+  border:none;
+  padding:1.6rem 2rem 1.2rem;
+}
+.bmi-modal .modal-title{ font-family:var(--font-display); font-weight:700; }
+.bmi-modal .modal-header .btn-close{ filter:invert(1); }
+.bmi-modal .modal-body{ padding:2rem; }
+
+@media (max-width:576px){
+  .bmi-modal .modal-body{ padding:1.5rem; }
+  .bmi-modal .modal-header{ padding:1.3rem 1.5rem 1rem; }
+}
+
+.bmi-modal .form-label{
+  font-family:var(--font-display);
+  font-size:.82rem;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--ink-soft);
+}
+
+.bmi-modal .form-control{
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:.7rem .9rem;
+  font-family:var(--font-mono);
+}
+
+.bmi-modal .form-control:focus{
+  border-color:var(--teal);
+  box-shadow:0 0 0 3px rgba(15,92,102,.15);
+}
+
+.bmi-modal .form-control.input-error{
+  border-color:var(--red);
+  box-shadow:0 0 0 3px rgba(193,68,60,.12);
+}
+
+.field-error{
+  font-size:.8rem;
+  color:var(--red);
+  margin-top:.3rem;
+  min-height:1.1em;
+}
+
+.calculate-bmi{
+  background:var(--ink);
+  color:#fff;
+  font-family:var(--font-display);
+  font-weight:600;
+  border:none;
+  border-radius:10px;
+  padding:.85rem;
+  width:100%;
+  transition:background .15s ease;
+}
+.calculate-bmi:hover{ background:var(--teal); }
+
+#result{ margin-top:1.75rem; padding-top:1.5rem; border-top:1px solid var(--line); text-align:center; }
+.gauge-wrap{ max-width:clamp(170px, 45vw, 260px); margin:0 auto; }
+#bmiOutput{
+  font-family:var(--font-mono);
+  font-size:2rem;
+  color:var(--ink);
+}
+.status-text{ font-family:var(--font-display); font-weight:600; font-size:1rem; margin-top:.25rem; }
+#healthAdvice{ font-size:.9rem; color:var(--ink-soft); margin-top:.6rem; }

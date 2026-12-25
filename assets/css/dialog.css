@@ -1,0 +1,71 @@
+/* ========================================
+   Shared Dialog Animations
+======================================== */
+
+dialog.modal,
+dialog.offcanvas {
+  --dialog-duration: 300ms;
+  --dialog-delay: 150ms;
+  --backdrop-duration: 150ms;
+  --dialog-backdrop: rgba(0, 0, 0, .5);
+  --dialog-easing: cubic-bezier(.22, .61, .36, 1);
+}
+
+/* Visibility */
+
+dialog.modal:not([open]),
+dialog.offcanvas:not([open]) {
+  display: none;
+}
+
+/* Backdrop */
+
+dialog.modal::backdrop,
+dialog.offcanvas::backdrop {
+  background: var(--dialog-backdrop);
+}
+
+/* Opening backdrop */
+
+dialog.is-open::backdrop {
+  animation: backdrop-in
+    var(--backdrop-duration) ease both;
+}
+
+/* Closing backdrop */
+
+dialog.is-closing::backdrop {
+  animation: backdrop-out
+    var(--backdrop-duration) ease
+    var(--dialog-duration) both;
+}
+
+/* Backdrop keyframes */
+
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes backdrop-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+/* Prevent background scrolling */
+
+html:has(dialog.modal[open], dialog.offcanvas[open]) {
+  overflow: hidden;
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.modal,
+  dialog.offcanvas {
+    --dialog-duration: 0ms;
+    --dialog-delay: 0ms;
+    --backdrop-duration: 0ms;
+  }
+}
+

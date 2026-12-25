@@ -1,0 +1,26 @@
+{
+  "name": "diabetes",
+  "version": "1.0.0",
+  "description": "This project is a static website designed to provide information about diabetes, including symptoms, prevention, and management. It also features an interactive modal-based self-assessment test to help users evaluate potential risk factors.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+  
+    "dev": "serve . -l 3000",
+    "build:css": "esbuild assets/css/main.css --bundle --minify --external:*.woff2 --outfile=assets/css/main.min.css",
+    "build:js": "esbuild assets/js/main.js --bundle --minify --outfile=assets/js/main.min.js",
+    "build": "npm run build:css && npm run build:js"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sass": "1.77.8",
+    "serve": "^14.2.8"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}
